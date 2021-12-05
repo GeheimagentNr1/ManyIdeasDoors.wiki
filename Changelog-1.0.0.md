@@ -1,0 +1,7 @@
+- Added 10 normal-sized doors for each wood and iron
+- Added 9 wooden Big Doors for every and some special types
+- Added 5 metal Big Doors from different materials
+- Added Outhouses for every wood
+- Added Police Box and Police Box Door
+- Added End Door
+- Added Player Door Sensor
