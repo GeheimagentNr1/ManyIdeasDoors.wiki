@@ -1,0 +1,2 @@
+- Added 10 normal-sized doors for copper
+- Added 2 wooden and 4 metal Big Doors for copper
