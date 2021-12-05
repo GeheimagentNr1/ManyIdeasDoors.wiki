@@ -1,0 +1,4 @@
+- Added 10 normal-sized doors for the nether woods
+- Added Big Doors for the nether woods
+- Added Outhouses for the nether woods
+- Added Big and normal-sized Door for netherite 
