@@ -1,0 +1,1 @@
+- Fix crash on breaking End Door
