@@ -9,4 +9,4 @@
 * [[1.2.1|Changelog 1.2.1]]
 * [[1.2.2|Changelog 1.2.2]]
 
-[Download](https://www.curseforge.com/minecraft/mc-mods/many-ideas-doors/files)
+[Download](https://www.curseforge.com/minecraft/mc-mods/manyideas-doors/files)
