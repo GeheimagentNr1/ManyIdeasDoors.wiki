@@ -1,0 +1,1 @@
+- Fix that double doors work with Quark
