@@ -1,7 +1,7 @@
 Welcome to the ManyIdeas Doors wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-doors).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-doors) and [Modrinth](https://modrinth.com/mod/manyideas-doors).  
 
 ## Support
 Support                   | Supported Minecraft Versions
